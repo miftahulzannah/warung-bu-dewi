@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Warung Bu Dewi: masakan rumahan dan aneka jajan.">
+    <title>Lokasi | Warung Bu Dewi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="assets/img/logo.jpg" alt="Warung Bu Dewi">
+        </a>
+
+        <button id="burger" aria-expanded="false" aria-controls="nav">Navigasi</button>
+
+        <nav id="nav">
+                            <a href="index.html" >
+                    Home                </a>
+                            <a href="menu.html" >
+                    Menu                </a>
+                            <a href="about.html" >
+                    Tentang Kami                </a>
+                            <a href="lokasi.html" aria-current="page">
+                    Lokasi                </a>
+                            <a href="kontak.html" >
+                    Kontak                </a>
+                        <a class="btn" href="https://wa.me/6283177445849?text=Halo%20Bu%20Dewi%2C%20saya%20mau%20bertanya." target="_blank" rel="noopener">Pesan via WhatsApp</a>
+        </nav>
+    </header>
+    <main>
+
+<section class="location-page">
+    <div class="location-heading">
+        <p class="eyebrow">Mudah ditemukan</p>
+        <h1>Mampir ke Warung Bu Dewi</h1>
+        <p>Catat alamatnya, lihat peta, lalu datang saat ingin menikmati masakan rumahan.</p>
+    </div>
+
+    <div class="location-layout">
+        <div class="location-panel">
+            <p class="location-kicker"><span class="location-pulse"></span> INFORMASI LOKASI</p>
+            <h2>Temukan warung kami</h2>
+            <address>Jalan Pendidikan, Dusun 2, Bandar Setia Gg. Layusis No.46 Medan Sumatera Utara</address>
+
+            <div class="location-hours">
+                <span class="location-icon" aria-hidden="true">◷</span>
+                <span><small>Jam buka</small><b>10.00 - 18.00 WIB</b></span>
+            </div>
+
+            <a class="btn location-directions" href="https://maps.app.goo.gl/aK6cWzQpywegqLLY7" target="_blank" rel="noopener">
+                Buka petunjuk arah <span aria-hidden="true">↗</span>
+            </a>
+
+            <p class="location-help">
+                Titik peta mungkin belum tepat. Minta patokan langsung lewat
+                <a href="https://wa.me/6283177445849?text=Halo%20Bu%20Dewi%2C%20boleh%20minta%20patokan%20lokasi%20warung%3F">WhatsApp Bu Dewi</a>.
+            </p>
+        </div>
+
+        <div class="location-map-card">
+            <div class="location-map-heading">
+                <span><i aria-hidden="true">⌖</i> Peta lokasi</span>
+                <small>Pencarian berdasarkan alamat</small>
+            </div>
+            <div class="location-map">
+                <iframe
+                    src="https://maps.google.com/maps?q=Jalan%20Pendidikan%2C%20Dusun%202%2C%20Bandar%20Setia%20Gg.%20Layusis%20No.46%20Medan%20Sumatera%20Utara&amp;output=embed"
+                    title="Peta lokasi Warung Bu Dewi berdasarkan alamat"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="location-map-caption">
+                <span class="location-caption-icon" aria-hidden="true">⌖</span>
+                <span><b>Warung Bu Dewi</b><small>Bandar Setia, Medan</small></span>
+            </div>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h2>Warung Bu Dewi</h2>
+                <p>Masakan rumahan &amp; aneka jajan</p>
+            </div>
+
+            <div>
+                <h3>Halaman</h3>
+                <ul>
+                                            <li><a href="index.html">Home</a></li>
+                                            <li><a href="menu.html">Menu</a></li>
+                                            <li><a href="about.html">Tentang Kami</a></li>
+                                            <li><a href="lokasi.html">Lokasi</a></li>
+                                            <li><a href="kontak.html">Kontak</a></li>
+                                    </ul>
+            </div>
+
+            <div>
+                <h3>Kontak</h3>
+                <p>Jalan Pendidikan, Dusun 2, Bandar Setia Gg. Layusis No.46 Medan Sumatera Utara</p>
+                <p>Buka 10.00 - 18.00 WIB</p>
+                <p><a href="https://wa.me/6283177445849?text=Halo%20Bu%20Dewi%2C%20saya%20mau%20bertanya.">WhatsApp +6283177445849</a></p>
+            </div>
+        </div>
+
+        <p class="copyright">&copy; 2026 Warung Bu Dewi</p>
+    </footer>
+
+    <button id="open" class="btn">Keranjang (<span id="count">0</span>)</button>
+
+    <dialog id="cart" aria-label="Keranjang">
+        <button id="close">Tutup</button>
+        <h2>Pesanan kamu</h2>
+        <ul id="items"></ul>
+        <p id="total"></p>
+        <label>Nama <input id="nama"></label>
+        <label>Pengambilan
+            <select id="cara">
+                <option>Ambil di warung</option>
+                <option>Diantar ke rumah</option>
+            </select>
+        </label>
+        <label>Alamat antar (isi jika diantar) <input id="alamat"></label>
+        <p>Ongkos antar dan jangkauan dikonfirmasi lewat WhatsApp.</p>
+        <label>Catatan <textarea id="catatan"></textarea></label>
+        <button class="btn" id="checkout">Kirim ke WhatsApp</button>
+    </dialog>
+
+    <script>const WA = "6283177445849";</script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
